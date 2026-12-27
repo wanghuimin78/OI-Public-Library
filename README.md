@@ -1,8 +1,25 @@
-# OI Public Library
-[![](https://img.shields.io/badge/Olympiad%20in%20Informatics-Public%20Library-blue)](https://github.com/enkerewpo/OI-Public-Library)
+# OI Public Library · 算法与编程资料库
 
-收录算法/编程相关的学习资料, 欢迎添加你认为有价值的各类资料!
+为准备信息学竞赛（OI）和自学编程的同学收集学习资料。可以按文件名找专题，选一份资料开始阅读，无需安装或运行程序。
 
-[![](https://img.shields.io/github/forks/enkerewpo/OI-Public-Library?label=Fork&style=social)](https://github.com/enkerewpo/OI-Public-Library)
-[![](https://img.shields.io/github/stars/enkerewpo/OI-Public-Library?style=social)](https://github.com/enkerewpo/OI-Public-Library)
-[![](https://img.shields.io/github/watchers/enkerewpo/OI-Public-Library?label=Watch&style=social)](https://github.com/enkerewpo/OI-Public-Library)
+**[按文件名查找资料](https://github.com/wanghuimin78/OI-Public-Library/find/master)** · [浏览全部目录](https://github.com/wanghuimin78/OI-Public-Library/tree/master) · [查看原项目](https://github.com/enkerewpo/OI-Public-Library)
+
+## 第一次来，怎么找资料？
+
+1. **选一个小问题。** 例如，想弄懂怎样用最短路算法求两点之间的最小距离。
+2. **搜文件名。** 点击上方「按文件名查找资料」，试试 `最短路` 或 `Dijkstra`。找不到时，换成更宽泛的关键词，如 `图论`。文件名搜索不会检索书籍正文。
+3. **打开文件。** 能预览就直接读。遇到无法预览的大文件，可在文件页选择下载该文件，无需下载整个仓库。
+
+## 读完一节，动手验证
+
+试着合上资料，用自己的话写出算法的适用条件，再手算一个小例子。比如学完最短路，可以画一张有三个点的图，让绕路比直达更短，看看程序能否给出你算出的答案。
+
+想在本地核对程序输出？可以用 [sample-lab 的加法示例](https://github.com/wanghuimin78/sample-lab#readme) 熟悉自测流程，再换成自己的输入和答案。
+
+## 分享倡议
+
+欢迎提交 Pull Request 补充资料、纠正分类或修复失效链接。推荐资料时，写清楚**适合谁读、需要哪些基础、能解决什么问题**，让下一位同学更容易选择。
+
+- 提交前先搜索现有文件，避免重复收录。
+- 请注明作者、原始出处和授权信息。只上传有权分享的内容，授权不明确时请提供作者或出版方的公开链接。
+- 欢迎分享自己的学习笔记和原创例题，尤其是你曾经卡住、后来想明白的那一步。
