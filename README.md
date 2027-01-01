@@ -1,17 +1,32 @@
 # OI Public Library · 信息学竞赛资料库
 
-按专题查阅算法讲义、历年论文和竞赛数据。第一次学算法，可以先做一道小题再读讲义。有了自己的程序，可以直接按题名找测试数据。
+这个仓库 fork 自 [enkerewpo/OI-Public-Library](https://github.com/enkerewpo/OI-Public-Library)。我在这份副本里整理了专题目录、历年论文和 [USACO 数据索引](USACO-INDEX.md)，方便按题名或年份找文件。讲义和论文归各自的作者所有。
 
-**[从第 1 道 C++17 练习开始](https://github.com/wanghuimin78/code/tree/main/problems/01-prefix)**　·　**[查 USACO 测试数据](USACO-INDEX.md)**　·　[按文件名搜索](https://github.com/wanghuimin78/OI-Public-Library/find/master)　·　[原项目](https://github.com/enkerewpo/OI-Public-Library)
+**[按文件名搜索](https://github.com/wanghuimin78/OI-Public-Library/find/master)** · [找论文](#历年论文) · [查测试数据](#usaco-测试数据) · [按专题找讲义](#专题书架)
 
-## 从一个问题开始
+只想读一篇的话，点文件名就能打开，不用把整个仓库下载下来。比如要找《背包九讲》，在文件名搜索里输入“背包”就行。找早年的集训队论文，按年份翻反而更快，有些文件只写了作者名。
 
-| 我想弄懂 | 先写一题 | 再读一篇 | 读完后试一试 |
-| --- | --- | --- | --- |
-| 静态查询到动态维护 | [前缀和](https://github.com/wanghuimin78/code/tree/main/problems/01-prefix) → [树状数组](https://github.com/wanghuimin78/code/tree/main/problems/05-fenwick) | [统计的力量——线段树全接触](%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%20DATA%20STRUCTURE/%E7%BB%9F%E8%AE%A1%E7%9A%84%E5%8A%9B%E9%87%8F%E2%80%94%E2%80%94%E7%BA%BF%E6%AE%B5%E6%A0%91%E5%85%A8%E6%8E%A5%E8%A7%A6%20-%20%E5%BC%A0%E6%98%86%E7%8E%AE.pdf) | 把区间求和改为区间最大值，思考前缀相减为什么失效 |
-| 无权图到带权图 | [网格 BFS](https://github.com/wanghuimin78/code/tree/main/problems/03-grid) → [Dijkstra](https://github.com/wanghuimin78/code/tree/main/problems/07-relay) | [浅谈最短路径问题中的分层思想](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2008/Day1/8.%E5%90%95%E5%AD%90%E9%89%B7%E3%80%8A%E6%B5%85%E8%B0%88%E6%9C%80%E7%9F%AD%E5%BE%84%E8%B7%AF%E9%97%AE%E9%A2%98%E4%B8%AD%E7%9A%84%E5%88%86%E5%B1%82%E6%80%9D%E6%83%B3%E3%80%8B/%E6%B5%85%E8%B0%88%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84%E9%97%AE%E9%A2%98%E4%B8%AD%E7%9A%84%E5%88%86%E5%B1%82%E6%80%9D%E6%83%B3.doc) | 如果能免费走一条边，怎样表示这次机会是否用过 |
-| 背包与状态设计 | [登山装备](https://github.com/wanghuimin78/code/tree/main/problems/06-pack) | [背包九讲](%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%20DYNAMIC%20PROGRAMMING/%E8%83%8C%E5%8C%85%E4%B9%9D%E8%AE%B2_v2%20-%20%E5%B4%94%E6%B7%BB%E7%BF%BC.pdf) | 将每种物品从限用一次改成不限次数，解释循环顺序 |
-| 字符串匹配 | [重叠信号](https://github.com/wanghuimin78/code/tree/main/problems/08-signal) | [后缀数组——处理字符串的有力工具](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2009/%E7%BD%97%E7%A9%97%E9%AA%9E/%E5%90%8E%E7%BC%80%E6%95%B0%E7%BB%84%E2%80%94%E2%80%94%E5%A4%84%E7%90%86%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%9A%84%E6%9C%89%E5%8A%9B%E5%B7%A5%E5%85%B7.pdf) | 固定一段长文本，比较查询一次和查询许多种模式的代价 |
+## 历年论文
+
+**1999–2009** 按年份分目录，里面有单篇文章。
+
+[1999](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/1999/) · [2000](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2000/) · [2001](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2001/) · [2002](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2002/) · [2003](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2003/) · [2004](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2004/) · [2005](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2005/) · [2006](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2006/) · [2007](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2007/) · [2008](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2008/) · [2009](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2009/)
+
+**2013–2021** 每年一份论文集。2013 到 2020 年是 PDF，2021 年是压缩包。
+
+[2013](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2013%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2014](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2014%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2015](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2015%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2016](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2016%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2017](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2017%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2018](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2018%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2019](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2019%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2020](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2020%E8%AE%BA%E6%96%87%E9%9B%86.pdf) · [2021 (ZIP)](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/%E5%9B%BD%E5%AE%B6%E9%9B%86%E8%AE%AD%E9%98%9F2021%E8%AE%BA%E6%96%87%E9%9B%86.zip)
+
+这份[原始目录](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/)里缺了 2010 到 2012 年。如果你碰巧知道公开的下载地址，欢迎在 [PR](https://github.com/wanghuimin78/OI-Public-Library/pulls) 里补个链接。
+
+## USACO 测试数据
+
+[按题名查 93 个目录](USACO-INDEX.md) · [生成索引的脚本](tools/usaco_index.py)
+
+比如 [1.2.1 Milking Cows](USACO/USACO%E5%85%A8%E9%83%A8%E6%B5%8B%E8%AF%95%E6%95%B0%E6%8D%AE/1.2.1%20Milking%20Cows/)，从 `input1.txt` 一直排到 `input10.txt`，却找不到 `output9.txt` 和 `output10.txt`。跑整题前先看一眼索引里缺哪些文件，能省下不少排查时间。
+
+93 个目录里有 8 个缺文件，按文件名一共配出了 **914 对**输入和答案。脚本只核对文件名，没验证答案。`input1.txt` 和 `gift1.in1` 这两套命名都可以直接交给 [sample-lab](https://github.com/wanghuimin78/sample-lab) 的 `--usaco` 模式。缺文件的题可以先单独跑已经配齐的几组。
+
+其他比赛资料 · [USACO 月赛资料（2001–2007）](USACO/%E3%80%90%E7%94%B1%20BirDOR%20%E6%95%B4%E7%90%86%E3%80%91USACO%202001-2007%20%E6%9C%88%E8%B5%9B%E6%B5%8B%E8%AF%95%E6%95%B0%E6%8D%AE%2B%E9%A2%98%E7%9B%AE%2B%E9%A2%98%E8%A7%A3/) · [2021 大学生算法设计超级联赛](%E6%AF%94%E8%B5%9B%20CONTEST/2021%E2%80%9CMINIEYE%E6%9D%AF%E2%80%9D%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%AE%97%E6%B3%95%E8%AE%BE%E8%AE%A1%E8%B6%85%E7%BA%A7%E8%81%94%E8%B5%9B/)。
 
 ## 专题书架
 
@@ -25,24 +40,21 @@
 | [英文资料](%E8%8B%B1%E6%96%87%E8%B5%84%E6%96%99%20ENGLISH%20MATERIALS/) | [DAG 最长路](%E8%8B%B1%E6%96%87%E8%B5%84%E6%96%99%20ENGLISH%20MATERIALS/Longest%20Path%20on%20DAG.pdf) · [最长公共子序列](%E8%8B%B1%E6%96%87%E8%B5%84%E6%96%99%20ENGLISH%20MATERIALS/Longest%20common%20subsequence.pdf) |
 | [其他专题](%E5%85%B6%E4%BB%96%20OTHERS/) | [CDQ 分治](%E5%85%B6%E4%BB%96%20OTHERS/CDQ%E5%88%86%E6%B2%BB%E5%85%A5%E9%97%A8%E7%BB%8F%E5%85%B8.pdf) · [博弈论](%E5%85%B6%E4%BB%96%20OTHERS/%E5%8D%9A%E5%BC%88%E8%AE%BA%E7%9B%B8%E5%85%B3%20-%20%E6%9D%8E%E6%99%93%E6%BD%87.pdf) |
 
-## 测试数据与赛后复盘
+## 读完想写道题
 
-**[USACO 训练数据索引](USACO-INDEX.md)** 覆盖 93 个题目目录，按文件名识别出 914 对输入与答案。8 个目录存在缺配，索引中已标明具体文件名。这个统计不代表所有答案都已通过验证。
+我在 [code](https://github.com/wanghuimin78/code) 里放了几道带测试数据的练习。比如看《背包九讲》第一讲时，可以拿「登山装备」试一下，分别正着和倒着枚举容量，看哪组数据先出错。
 
-- **我有程序，想跑数据。** 打开索引，按题名选择目录。用 [sample-lab](https://github.com/wanghuimin78/sample-lab#readme) 的 `--usaco` 模式直接读取旧文件名。
-- **我在出题，想核查数据。** 用 [dupe-audit](https://github.com/wanghuimin78/dupe-audit#readme) 的 `--inputs-only` 检查自己整理的 `.in` 文件。保留能揭示不同错误的测试点。
-- **我想找历史比赛。** [USACO 月赛资料（2001–2007）](USACO/%E3%80%90%E7%94%B1%20BirDOR%20%E6%95%B4%E7%90%86%E3%80%91USACO%202001-2007%20%E6%9C%88%E8%B5%9B%E6%B5%8B%E8%AF%95%E6%95%B0%E6%8D%AE%2B%E9%A2%98%E7%9B%AE%2B%E9%A2%98%E8%A7%A3/) · [2021 大学生算法设计超级联赛](%E6%AF%94%E8%B5%9B%20CONTEST/2021%E2%80%9CMINIEYE%E6%9D%AF%E2%80%9D%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%AE%97%E6%B3%95%E8%AE%BE%E8%AE%A1%E8%B6%85%E7%BA%A7%E8%81%94%E8%B5%9B/)。
+| 专题 | 可以先写的题 | 相关讲义 |
+| --- | --- | --- |
+| 静态查询到动态维护 | [前缀和](https://github.com/wanghuimin78/code/tree/main/problems/01-prefix) → [树状数组](https://github.com/wanghuimin78/code/tree/main/problems/05-fenwick) | [统计的力量——线段树全接触](%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%20DATA%20STRUCTURE/%E7%BB%9F%E8%AE%A1%E7%9A%84%E5%8A%9B%E9%87%8F%E2%80%94%E2%80%94%E7%BA%BF%E6%AE%B5%E6%A0%91%E5%85%A8%E6%8E%A5%E8%A7%A6%20-%20%E5%BC%A0%E6%98%86%E7%8E%AE.pdf) |
+| 无权图到带权图 | [网格 BFS](https://github.com/wanghuimin78/code/tree/main/problems/03-grid) → [Dijkstra](https://github.com/wanghuimin78/code/tree/main/problems/07-relay) | [浅谈最短路径问题中的分层思想](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2008/Day1/8.%E5%90%95%E5%AD%90%E9%89%B7%E3%80%8A%E6%B5%85%E8%B0%88%E6%9C%80%E7%9F%AD%E5%BE%84%E8%B7%AF%E9%97%AE%E9%A2%98%E4%B8%AD%E7%9A%84%E5%88%86%E5%B1%82%E6%80%9D%E6%83%B3%E3%80%8B/%E6%B5%85%E8%B0%88%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84%E9%97%AE%E9%A2%98%E4%B8%AD%E7%9A%84%E5%88%86%E5%B1%82%E6%80%9D%E6%83%B3.doc) |
+| 背包与状态设计 | [登山装备](https://github.com/wanghuimin78/code/tree/main/problems/06-pack) | [背包九讲](%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%20DYNAMIC%20PROGRAMMING/%E8%83%8C%E5%8C%85%E4%B9%9D%E8%AE%B2_v2%20-%20%E5%B4%94%E6%B7%BB%E7%BF%BC.pdf) |
+| 字符串匹配 | [重叠信号](https://github.com/wanghuimin78/code/tree/main/problems/08-signal) | [后缀数组——处理字符串的有力工具](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2009/%E7%BD%97%E7%A9%97%E9%AA%9E/%E5%90%8E%E7%BC%80%E6%95%B0%E7%BB%84%E2%80%94%E2%80%94%E5%A4%84%E7%90%86%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%9A%84%E6%9C%89%E5%8A%9B%E5%B7%A5%E5%85%B7.pdf) |
 
-## IOI 中国国家候选队论文
+出题时担心复制了两份相同的输入，可以用 [dupe-audit](https://github.com/wanghuimin78/dupe-audit) 检查自己整理好的 `.in` 文件。
 
-[1999](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/1999/) · [2000](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2000/) · [2001](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2001/) · [2002](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2002/) · [2003](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2003/) · [2004](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2004/) · [2005](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2005/) · [2006](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2006/) · [2007](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2007/) · [2008](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2008/) · [2009](IOI%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%80%99%E9%80%89%E9%98%9F%E8%AE%BA%E6%96%87/2009/)
+---
 
-早期目录里有些文件只写了作者姓名。知道年份时直接点上方年份，再找作者。文件名搜索不会检索正文。遇到无法预览的文件，可以单独下载，无需克隆整个资料库。
+目录与索引整理 · [bias_concrete](https://github.com/wanghuimin78)　｜　[上游仓库](https://github.com/enkerewpo/OI-Public-Library)
 
-## 一起整理资料
-
-欢迎通过 Pull Request 修正分类、补全作者信息，或写一篇能帮助后来者入门的导读。推荐材料时，写清楚**适合谁读、需要哪些基础、读完能解决什么问题**。
-
-- 遇到错误数据，请附题名、文件名和最小反例。补充历史数据时请注明可靠出处，避免直接把某个程序的输出当作标准答案。
-- 请尊重作者与赛事规则，仅分享有权公开的内容。授权不明确时，请提供原作者或出版方公开的页面链接。
-- 本仓库基于 [enkerewpo/OI-Public-Library](https://github.com/enkerewpo/OI-Public-Library) 整理。原有资料归各自作者所有，新增导航和索引用于学习检索。
+如果有链接失效、作者漏标或数据配错，告诉我具体路径就好。补资料请附出处，授权不确定时优先贴原作者公开的链接。
